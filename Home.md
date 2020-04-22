@@ -19,7 +19,7 @@ All bug fixes and enhancements should start on their own branch from estMap. Whe
 1. If issue also applies to the public site, merge/cherry pick changes to the **publicSite** branch and deploy with pubdev.bat.
 7. Update Bugzilla and GitHub issue.
 8. Test.
-9. When verified, migrate any Java-side changes to Preprod SVN branch, merge or cherry-pick from the feature branch (NOT stage) to estMap.
+9. When verified, migrate any Java-side changes to Preprod SVN branch, merge or cherry-pick from the feature branch (NOT stage) to estMap. (Or create a pull request. I'm typically not doing these because it's a request from me to me.)
 10. Deploy to pre-prod and verify changes are merged correctly.
 11. Submit a Change Approval Request
 12. On approval, or after COB (depending on whether changes will impact availability), publish to prod.
