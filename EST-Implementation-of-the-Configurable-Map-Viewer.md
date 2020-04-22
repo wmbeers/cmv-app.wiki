@@ -1,6 +1,4 @@
-# EST Implementation of the Configurable Map Viewer
-
-## Persistent Branches
+# Persistent Branches
 
 * **estMap** The production branch published to www.fla-etat.org/est/secure/map
 * **stage** The testing branch published to stage.fla-etat.org/est/secure/map
@@ -8,10 +6,10 @@
 
 Branches for pre-prod, dev, and pubDev may be added at a later date. As of this writing feature branches (see below) are what are typically published to dev, and estMap is what is typically published to pre-prod (using preprod.bat) after feature branches are merged to estMap after testing is complete.
 
-## Feature Branches
+# Feature Branches
 All bug fixes and enhancements should start on their own branch from estMap. When ready for testing, use merge or cherry-pick to migrate changes to the **stage** branch and deploy with stage.bat. When testing is complete, use merge or cherry-pick to migrate changes from the feature branch (NOT stage) to estMap, deploy with preprod.bat, verify on pre-prod, and when ready deploy to production with prod.bat.
 
-## Typical Workflow
+# Typical Workflow
 1. When an issue or enhancement is identified, create a bug in Bugzilla as well as a companion issue in GitHub. If the issue affects the public site, tag the GitHub issue with the **public site** tag.
 2. Branch estMap into a new branch, named with some brief identifier and the GitHub issue number.
 3. Switch to the new branch, make necessary changes, commit to new branch.
